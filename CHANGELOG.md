@@ -1,0 +1,19 @@
+# Changelog
+
+## [v0.1.5](https://github.com/k1LoW/gh-copilot-review/compare/v0.1.4...v0.1.5) - 2026-03-18
+
+## [v0.1.4](https://github.com/k1LoW/gh-copilot-review/compare/v0.1.3...v0.1.4) - 2026-03-18
+### Fix bug 🐛
+- fix: minimize review body only, not inline comments by @k1LoW in https://github.com/k1LoW/gh-copilot-review/pull/6
+
+## [v0.1.3](https://github.com/k1LoW/gh-copilot-review/compare/v0.1.2...v0.1.3) - 2026-03-18
+
+## [v0.1.2](https://github.com/k1LoW/gh-copilot-review/compare/v0.1.1...v0.1.2) - 2026-03-18
+
+## [v0.1.1](https://github.com/k1LoW/gh-copilot-review/compare/v0.1.0...v0.1.1) - 2026-03-18
+
+## [v0.1.0](https://github.com/k1LoW/gh-copilot-review/commits/v0.1.0) - 2026-03-18
+### Other Changes
+- Release for v0.1.0 by @github-actions[bot] in https://github.com/k1LoW/gh-copilot-review/pull/1
+
+## [v0.1.0](https://github.com/k1LoW/gh-copilot-review/commits/v0.1.0) - 2026-03-18
